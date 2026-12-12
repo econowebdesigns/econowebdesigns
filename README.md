@@ -1,10 +1,10 @@
-# Hi, I'm Edmond Galita 👋
+# Welcome to Econoweb Designs
 
-**Web Consultant · Founder of Econoweb Designs · Lifelong Learner**
+**Website Consulting · Maintenance & Support · Continuous Learning**
 
-I've been working with websites and web technologies since 2000, with a focus on helping individuals and small businesses establish, maintain and improve their online presence.
+Established in 2000, Econoweb Designs helps individuals and small businesses establish, maintain and improve their online presence.
 
-I enjoy exploring new technologies, expanding my knowledge and finding practical solutions to everyday website challenges.
+This space is dedicated to exploring new technologies, expanding knowledge and sharing practical solutions to everyday website challenges.
 
 ## Areas of interest & ongoing learning
 
@@ -16,7 +16,7 @@ I enjoy exploring new technologies, expanding my knowledge and finding practical
 
 **[Econoweb Media Optimizer](https://github.com/econowebdesigns/econoweb-media-optimizer)** — A free, open-source WordPress plugin designed to simplify media management and improve website performance through responsive WebP optimization.
 
-## My approach
+## Guiding principles
 
 - Keep solutions practical, simple and maintainable.
 - Make security and reliability part of the development process.
